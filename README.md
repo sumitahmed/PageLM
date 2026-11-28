@@ -233,6 +233,12 @@ If you find PageLM useful, please consider supporting:
 
 Your support helps fund ongoing development and hosting.
 
+You can also support the maintainer directly:
+
+<a href="https://buymeacoffee.com/sumitahmed" target="_blank">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="60" width="217" />
+</a>
+
 ---
 
 ## 📜 License
